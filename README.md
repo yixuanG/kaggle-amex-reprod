@@ -1,6 +1,6 @@
 # AMEX Credit Default Prediction — 1st Place Solution Reproduction
 
-Reproducing the [winning solution](https://github.com/jxzly/Kaggle-American-Express-Default-Prediction-1st-solution) for [Kaggle's American Express Default Prediction competition](https://www.kaggle.com/competitions/amex-default-prediction). Combines LightGBM DART with GRU neural networks to explore feature engineering, multi-model ensemble, and time-series modeling in credit risk assessment.
+Reproducing the [winning solution](https://www.kaggle.com/competitions/amex-default-prediction/writeups/lucky-shake-1st-solution-update-github-code) for [Kaggle's American Express Default Prediction competition](https://www.kaggle.com/competitions/amex-default-prediction). Combines LightGBM DART with GRU neural networks to explore feature engineering, multi-model ensemble, and time-series modeling in credit risk assessment.
 
 ## Dataset
 
