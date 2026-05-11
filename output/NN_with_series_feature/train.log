@@ -1,0 +1,6 @@
+{'epochs': 5, 'smoothing': 0.001, 'clipnorm': 1, 'patience': 50, 'lr': 0.0003, 'batch_size': 256, 'folds': 3, 'seed': 42}
+[epoch 0] lr:0.001000 loss:0.249701 metric:0.772450 mean:0.262689
+[epoch 1] lr:0.001000 loss:0.233030 metric:0.775859 mean:0.264892
+[epoch 2] lr:0.001000 loss:0.229322 metric:0.777613 mean:0.257486
+[epoch 3] lr:0.001000 loss:0.225937 metric:0.780351 mean:0.261793
+[fold 0] best metric: 0.780351

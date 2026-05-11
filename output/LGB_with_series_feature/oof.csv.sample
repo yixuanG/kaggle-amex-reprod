@@ -1,0 +1,9 @@
+This file is excluded from git due to size (134 MB, 1.66M rows).
+Regenerate it by running:
+
+    python pipeline.py --step 3
+
+Schema:
+  customer_ID,target
+  Per-statement OOF predictions from the preliminary LightGBM-DART model.
+  Used as input for Step 4 (Feature Combine) to create target1..target13 features.

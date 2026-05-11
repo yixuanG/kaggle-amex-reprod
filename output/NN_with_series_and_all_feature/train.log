@@ -1,0 +1,14 @@
+{'epochs': 5, 'smoothing': 0.001, 'clipnorm': 1, 'patience': 50, 'lr': 0.0003, 'batch_size': 256, 'folds': 3, 'seed': 42}
+[epoch 0] lr:0.001000 loss:0.244466 metric:0.783338 mean:0.310441
+[epoch 1] lr:0.001000 loss:0.224952 metric:0.791901 mean:0.238079
+[fold 0] best metric: 0.791901
+[epoch 0] lr:0.001000 loss:0.244737 metric:0.774983 mean:0.268420
+[epoch 1] lr:0.001000 loss:0.226386 metric:0.776501 mean:0.238834
+[epoch 2] lr:0.001000 loss:0.221404 metric:0.781253 mean:0.252812
+[epoch 3] lr:0.001000 loss:0.217552 metric:0.781335 mean:0.226203
+[epoch 4] lr:0.001000 loss:0.212545 metric:0.782349 mean:0.264414
+[fold 1] best metric: 0.782349
+[epoch 0] lr:0.001000 loss:0.244930 metric:0.780687 mean:0.255830
+[epoch 1] lr:0.001000 loss:0.226018 metric:0.786232 mean:0.235609
+[fold 2] best metric: 0.786232
+all valid mean metric: 0.786827

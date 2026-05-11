@@ -1,0 +1,26 @@
+# Large data files
+raw/
+input/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Original source repo
+Kaggle-American-Express-Default-Prediction-1st-solution/
+
+# Model checkpoints (large binaries)
+*.ckpt
+
+# Submission files (generated from OOF anyway)
+submission*csv*
+
+# Experiment logs
+experiment_log.csv
+
+# Large per-statement OOF (regeneratable)
+output/LGB_with_series_feature/oof.csv
